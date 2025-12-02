@@ -18,7 +18,7 @@ public class NewsServiceIml implements NewsService {
 
     @Override
     public void save(NewsSaveRequestDto newsSaveRequestDto) {
-        // asdasdasdasd
+        // save NewsSaveRequest
         newsRepository.save(NewsUtil.toNews(newsSaveRequestDto));
     }
 
